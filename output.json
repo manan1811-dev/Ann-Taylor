@@ -1,0 +1,1373 @@
+{
+    "name": "Camp Shirt",
+    "brand": "Ann Taylor",
+    "suggestedGender": "female",
+    "price": "$41.70",
+    "selected_size": "Classic",
+    "all_size": [
+        "Classic",
+        "Petite"
+    ],
+    "material": "100% Polyester",
+    "images": [
+        "https://anninc.scene7.com/is/image/AN/436744_1362?$fullBpdp$",
+        "https://anninc.scene7.com/is/image/AN/436744_1362_ALT1?$fullBpdp$",
+        "https://anninc.scene7.com/is/image/AN/436744_1362_ALT2?$fullBpdp$"
+    ],
+    "page_url": "https://www.anntaylor.com/clothing/tops-and-blouses/cata000010/camp-shirt/436744.html?dwvar_436744_color=1362",
+    "description": "We've updated our camp shirt with a covered button front and extra shirring, for a fluid and streamlined silhouette that works anywhere. Point collar. Long sleeves with button cuffs. Hidden-button front placket with pleat beneath. Front flap patch pockets. Shirred forward shoulder seams and back yoke. Shirttail hem.",
+    "product_details": {
+        "Fit": "Classic: an easy, Body-skimming fit",
+        "Length": "28 1/4\" long",
+        "Fabric & Care": "100% Polyester Machine Washable Imported",
+        "Style #": "436744"
+    },
+    "reviews": "696",
+    "rating": "4.7 out of 5 Customer Rating",
+    "variants": [
+        {
+            "sku": "23814301",
+            "color": "Black",
+            "size": "XXS",
+            "price": 47.7
+        },
+        {
+            "sku": "23814318",
+            "color": "Black",
+            "size": "XS",
+            "price": 47.7
+        },
+        {
+            "sku": "23814325",
+            "color": "Black",
+            "size": "S",
+            "price": 47.7
+        },
+        {
+            "sku": "23814332",
+            "color": "Black",
+            "size": "M",
+            "price": 47.7
+        },
+        {
+            "sku": "23814349",
+            "color": "Black",
+            "size": "L",
+            "price": 47.7
+        },
+        {
+            "sku": "23814356",
+            "color": "Black",
+            "size": "XL",
+            "price": 47.7
+        },
+        {
+            "sku": "23814363",
+            "color": "Black",
+            "size": "XXL",
+            "price": 47.7
+        },
+        {
+            "sku": "24200165",
+            "color": "Night Sky",
+            "size": "XXS",
+            "price": 47.7
+        },
+        {
+            "sku": "24200172",
+            "color": "Night Sky",
+            "size": "XS",
+            "price": 47.7
+        },
+        {
+            "sku": "24200189",
+            "color": "Night Sky",
+            "size": "S",
+            "price": 47.7
+        },
+        {
+            "sku": "24200196",
+            "color": "Night Sky",
+            "size": "M",
+            "price": 47.7
+        },
+        {
+            "sku": "24201100",
+            "color": "Night Sky",
+            "size": "L",
+            "price": 47.7
+        },
+        {
+            "sku": "24201117",
+            "color": "Night Sky",
+            "size": "XL",
+            "price": 47.7
+        },
+        {
+            "sku": "24201124",
+            "color": "Night Sky",
+            "size": "XXL",
+            "price": 47.7
+        },
+        {
+            "sku": "29036769",
+            "color": "Crisp Periwinkle",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "29036776",
+            "color": "Crisp Periwinkle",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "29036783",
+            "color": "Crisp Periwinkle",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "29036790",
+            "color": "Crisp Periwinkle",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "29039104",
+            "color": "Crisp Periwinkle",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "29039111",
+            "color": "Crisp Periwinkle",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "29039128",
+            "color": "Crisp Periwinkle",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "30349759",
+            "color": "Graceful Orchid",
+            "size": "XXS",
+            "price": 17.93
+        },
+        {
+            "sku": "30349766",
+            "color": "Graceful Orchid",
+            "size": "XS",
+            "price": 17.93
+        },
+        {
+            "sku": "30349773",
+            "color": "Graceful Orchid",
+            "size": "S",
+            "price": 17.93
+        },
+        {
+            "sku": "30349780",
+            "color": "Graceful Orchid",
+            "size": "M",
+            "price": 17.93
+        },
+        {
+            "sku": "30349797",
+            "color": "Graceful Orchid",
+            "size": "L",
+            "price": 17.93
+        },
+        {
+            "sku": "30351004",
+            "color": "Graceful Orchid",
+            "size": "XL",
+            "price": 17.93
+        },
+        {
+            "sku": "30351011",
+            "color": "Graceful Orchid",
+            "size": "XXL",
+            "price": 17.93
+        },
+        {
+            "sku": "30704459",
+            "color": "Peacock Blue",
+            "size": "XXS",
+            "price": 29.93
+        },
+        {
+            "sku": "30704466",
+            "color": "Peacock Blue",
+            "size": "XS",
+            "price": 29.93
+        },
+        {
+            "sku": "30704473",
+            "color": "Peacock Blue",
+            "size": "S",
+            "price": 29.93
+        },
+        {
+            "sku": "30704480",
+            "color": "Peacock Blue",
+            "size": "M",
+            "price": 29.93
+        },
+        {
+            "sku": "30704497",
+            "color": "Peacock Blue",
+            "size": "L",
+            "price": 29.93
+        },
+        {
+            "sku": "30704503",
+            "color": "Peacock Blue",
+            "size": "XL",
+            "price": 29.93
+        },
+        {
+            "sku": "30704510",
+            "color": "Peacock Blue",
+            "size": "XXL",
+            "price": 29.93
+        },
+        {
+            "sku": "31886017",
+            "color": "Spicy Orange",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "31886024",
+            "color": "Spicy Orange",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "31886031",
+            "color": "Spicy Orange",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "31886048",
+            "color": "Spicy Orange",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "31886055",
+            "color": "Spicy Orange",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "31886062",
+            "color": "Spicy Orange",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "31886079",
+            "color": "Spicy Orange",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "32224924",
+            "color": "Celestial Blue",
+            "size": "XXS",
+            "price": 20.93
+        },
+        {
+            "sku": "32224931",
+            "color": "Celestial Blue",
+            "size": "XS",
+            "price": 20.93
+        },
+        {
+            "sku": "32224948",
+            "color": "Celestial Blue",
+            "size": "S",
+            "price": 20.93
+        },
+        {
+            "sku": "32224955",
+            "color": "Celestial Blue",
+            "size": "M",
+            "price": 20.93
+        },
+        {
+            "sku": "32224962",
+            "color": "Celestial Blue",
+            "size": "L",
+            "price": 20.93
+        },
+        {
+            "sku": "32224979",
+            "color": "Celestial Blue",
+            "size": "XL",
+            "price": 20.93
+        },
+        {
+            "sku": "32224986",
+            "color": "Celestial Blue",
+            "size": "XXL",
+            "price": 20.93
+        },
+        {
+            "sku": "32348750",
+            "color": "Razzle Dazzle",
+            "size": "XXS",
+            "price": 29.93
+        },
+        {
+            "sku": "32348767",
+            "color": "Razzle Dazzle",
+            "size": "XS",
+            "price": 29.93
+        },
+        {
+            "sku": "32348774",
+            "color": "Razzle Dazzle",
+            "size": "S",
+            "price": 29.93
+        },
+        {
+            "sku": "32348781",
+            "color": "Razzle Dazzle",
+            "size": "M",
+            "price": 29.93
+        },
+        {
+            "sku": "32348798",
+            "color": "Razzle Dazzle",
+            "size": "L",
+            "price": 29.93
+        },
+        {
+            "sku": "32349405",
+            "color": "Razzle Dazzle",
+            "size": "XL",
+            "price": 29.93
+        },
+        {
+            "sku": "32349412",
+            "color": "Razzle Dazzle",
+            "size": "XXL",
+            "price": 29.93
+        },
+        {
+            "sku": "32519464",
+            "color": "Ominous Teal",
+            "size": "XXS",
+            "price": 32.99
+        },
+        {
+            "sku": "32519471",
+            "color": "Ominous Teal",
+            "size": "XS",
+            "price": 32.99
+        },
+        {
+            "sku": "32519488",
+            "color": "Ominous Teal",
+            "size": "S",
+            "price": 32.99
+        },
+        {
+            "sku": "32519495",
+            "color": "Ominous Teal",
+            "size": "M",
+            "price": 32.99
+        },
+        {
+            "sku": "32523102",
+            "color": "Ominous Teal",
+            "size": "L",
+            "price": 32.99
+        },
+        {
+            "sku": "32523119",
+            "color": "Ominous Teal",
+            "size": "XL",
+            "price": 32.99
+        },
+        {
+            "sku": "32523126",
+            "color": "Ominous Teal",
+            "size": "XXL",
+            "price": 32.99
+        },
+        {
+            "sku": "32702354",
+            "color": "Ozone",
+            "size": "XXS",
+            "price": 23.93
+        },
+        {
+            "sku": "32702361",
+            "color": "Ozone",
+            "size": "XS",
+            "price": 23.93
+        },
+        {
+            "sku": "32702378",
+            "color": "Ozone",
+            "size": "S",
+            "price": 23.93
+        },
+        {
+            "sku": "32702385",
+            "color": "Ozone",
+            "size": "M",
+            "price": 23.93
+        },
+        {
+            "sku": "32702392",
+            "color": "Ozone",
+            "size": "L",
+            "price": 23.93
+        },
+        {
+            "sku": "32703108",
+            "color": "Ozone",
+            "size": "XL",
+            "price": 23.93
+        },
+        {
+            "sku": "32703115",
+            "color": "Ozone",
+            "size": "XXL",
+            "price": 23.93
+        },
+        {
+            "sku": "33012278",
+            "color": "Bubblegum",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "33012285",
+            "color": "Bubblegum",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "33012292",
+            "color": "Bubblegum",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "33012308",
+            "color": "Bubblegum",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "33012315",
+            "color": "Bubblegum",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "33012322",
+            "color": "Bubblegum",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "33012339",
+            "color": "Bubblegum",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "33282848",
+            "color": "Sweet Clover",
+            "size": "XXS",
+            "price": 29.93
+        },
+        {
+            "sku": "33282855",
+            "color": "Sweet Clover",
+            "size": "XS",
+            "price": 29.93
+        },
+        {
+            "sku": "33282862",
+            "color": "Sweet Clover",
+            "size": "S",
+            "price": 29.93
+        },
+        {
+            "sku": "33282879",
+            "color": "Sweet Clover",
+            "size": "M",
+            "price": 29.93
+        },
+        {
+            "sku": "33282886",
+            "color": "Sweet Clover",
+            "size": "L",
+            "price": 29.93
+        },
+        {
+            "sku": "33282893",
+            "color": "Sweet Clover",
+            "size": "XL",
+            "price": 29.93
+        },
+        {
+            "sku": "33285207",
+            "color": "Sweet Clover",
+            "size": "XXL",
+            "price": 29.93
+        },
+        {
+            "sku": "33427119",
+            "color": "Cool Peri",
+            "size": "XXS",
+            "price": 23.93
+        },
+        {
+            "sku": "33427126",
+            "color": "Cool Peri",
+            "size": "XS",
+            "price": 23.93
+        },
+        {
+            "sku": "33427133",
+            "color": "Cool Peri",
+            "size": "S",
+            "price": 23.93
+        },
+        {
+            "sku": "33427140",
+            "color": "Cool Peri",
+            "size": "M",
+            "price": 23.93
+        },
+        {
+            "sku": "33427157",
+            "color": "Cool Peri",
+            "size": "L",
+            "price": 23.93
+        },
+        {
+            "sku": "33427164",
+            "color": "Cool Peri",
+            "size": "XL",
+            "price": 23.93
+        },
+        {
+            "sku": "33427171",
+            "color": "Cool Peri",
+            "size": "XXL",
+            "price": 23.93
+        },
+        {
+            "sku": "33602899",
+            "color": "Lilac Bloom",
+            "size": "XXS",
+            "price": 29.93
+        },
+        {
+            "sku": "33606903",
+            "color": "Lilac Bloom",
+            "size": "XS",
+            "price": 29.93
+        },
+        {
+            "sku": "33606910",
+            "color": "Lilac Bloom",
+            "size": "S",
+            "price": 29.93
+        },
+        {
+            "sku": "33606927",
+            "color": "Lilac Bloom",
+            "size": "M",
+            "price": 29.93
+        },
+        {
+            "sku": "33606934",
+            "color": "Lilac Bloom",
+            "size": "L",
+            "price": 29.93
+        },
+        {
+            "sku": "33606941",
+            "color": "Lilac Bloom",
+            "size": "XL",
+            "price": 29.93
+        },
+        {
+            "sku": "33606958",
+            "color": "Lilac Bloom",
+            "size": "XXL",
+            "price": 29.93
+        },
+        {
+            "sku": "33789972",
+            "color": "Orange Twist",
+            "size": "XXS",
+            "price": 20.93
+        },
+        {
+            "sku": "33789989",
+            "color": "Orange Twist",
+            "size": "XS",
+            "price": 20.93
+        },
+        {
+            "sku": "33789996",
+            "color": "Orange Twist",
+            "size": "S",
+            "price": 20.93
+        },
+        {
+            "sku": "33790701",
+            "color": "Orange Twist",
+            "size": "M",
+            "price": 20.93
+        },
+        {
+            "sku": "33790718",
+            "color": "Orange Twist",
+            "size": "L",
+            "price": 20.93
+        },
+        {
+            "sku": "33790725",
+            "color": "Orange Twist",
+            "size": "XL",
+            "price": 20.93
+        },
+        {
+            "sku": "33790732",
+            "color": "Orange Twist",
+            "size": "XXL",
+            "price": 20.93
+        },
+        {
+            "sku": "33912851",
+            "color": "Lavish Blue",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "33912868",
+            "color": "Lavish Blue",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "33912875",
+            "color": "Lavish Blue",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "33912882",
+            "color": "Lavish Blue",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "33912899",
+            "color": "Lavish Blue",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "33912905",
+            "color": "Lavish Blue",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "33912912",
+            "color": "Lavish Blue",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "34066911",
+            "color": "Bright Lilac",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "34066928",
+            "color": "Bright Lilac",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "34066935",
+            "color": "Bright Lilac",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "34066942",
+            "color": "Bright Lilac",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "34066959",
+            "color": "Bright Lilac",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "34066966",
+            "color": "Bright Lilac",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "34066973",
+            "color": "Bright Lilac",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "34182796",
+            "color": "Vibrant Green",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "34184516",
+            "color": "Vibrant Green",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "34184523",
+            "color": "Vibrant Green",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "34184530",
+            "color": "Vibrant Green",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "34184547",
+            "color": "Vibrant Green",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "34184554",
+            "color": "Vibrant Green",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "34184561",
+            "color": "Vibrant Green",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "34760918",
+            "color": "Lemon Drizzle",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "34760925",
+            "color": "Lemon Drizzle",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "34760932",
+            "color": "Lemon Drizzle",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "34760949",
+            "color": "Lemon Drizzle",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "34760956",
+            "color": "Lemon Drizzle",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "34760963",
+            "color": "Lemon Drizzle",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "34760970",
+            "color": "Lemon Drizzle",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "34997499",
+            "color": "Aqua Pop",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "34998007",
+            "color": "Aqua Pop",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "34998014",
+            "color": "Aqua Pop",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "34998021",
+            "color": "Aqua Pop",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "34998038",
+            "color": "Aqua Pop",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "34998045",
+            "color": "Aqua Pop",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "34998052",
+            "color": "Aqua Pop",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "35274469",
+            "color": "Bright Brick",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "35274476",
+            "color": "Bright Brick",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "35274483",
+            "color": "Bright Brick",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "35274490",
+            "color": "Bright Brick",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "35276500",
+            "color": "Bright Brick",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "35276517",
+            "color": "Bright Brick",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "35276524",
+            "color": "Bright Brick",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "35276531",
+            "color": "Venice Haze",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "35276548",
+            "color": "Venice Haze",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "35276555",
+            "color": "Venice Haze",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "35276562",
+            "color": "Venice Haze",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "35276579",
+            "color": "Venice Haze",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "35276586",
+            "color": "Venice Haze",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "35276593",
+            "color": "Venice Haze",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "35546559",
+            "color": "Oceanside",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "35546566",
+            "color": "Oceanside",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "35546573",
+            "color": "Oceanside",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "35546580",
+            "color": "Oceanside",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "35546597",
+            "color": "Oceanside",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "35547709",
+            "color": "Oceanside",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "35547716",
+            "color": "Oceanside",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "35703471",
+            "color": "Berry Shake",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "35703488",
+            "color": "Berry Shake",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "35703495",
+            "color": "Berry Shake",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "35704201",
+            "color": "Berry Shake",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "35704218",
+            "color": "Berry Shake",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "35704225",
+            "color": "Berry Shake",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "35704232",
+            "color": "Berry Shake",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848073",
+            "color": "Green Marais",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848080",
+            "color": "Green Marais",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848097",
+            "color": "Green Marais",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "35848103",
+            "color": "Green Marais",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "35848110",
+            "color": "Green Marais",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "35848127",
+            "color": "Green Marais",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848134",
+            "color": "Green Marais",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848141",
+            "color": "Plum Rose",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848158",
+            "color": "Plum Rose",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848165",
+            "color": "Plum Rose",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "35848172",
+            "color": "Plum Rose",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "35848189",
+            "color": "Plum Rose",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "35848196",
+            "color": "Plum Rose",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848202",
+            "color": "Plum Rose",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848219",
+            "color": "Twilight Lavender",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848226",
+            "color": "Twilight Lavender",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "35848233",
+            "color": "Twilight Lavender",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "35848240",
+            "color": "Twilight Lavender",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "35848257",
+            "color": "Twilight Lavender",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "35848264",
+            "color": "Twilight Lavender",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "35848271",
+            "color": "Twilight Lavender",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "36088263",
+            "color": "Grenadine Punch",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "36088270",
+            "color": "Grenadine Punch",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "36088287",
+            "color": "Grenadine Punch",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "36088294",
+            "color": "Grenadine Punch",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "36088508",
+            "color": "Grenadine Punch",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "36088515",
+            "color": "Grenadine Punch",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "36088522",
+            "color": "Grenadine Punch",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "36423606",
+            "color": "Vivid Apricot",
+            "size": "XXS",
+            "price": 32.93
+        },
+        {
+            "sku": "36423613",
+            "color": "Vivid Apricot",
+            "size": "XS",
+            "price": 32.93
+        },
+        {
+            "sku": "36423620",
+            "color": "Vivid Apricot",
+            "size": "S",
+            "price": 32.93
+        },
+        {
+            "sku": "36423637",
+            "color": "Vivid Apricot",
+            "size": "M",
+            "price": 32.93
+        },
+        {
+            "sku": "36423644",
+            "color": "Vivid Apricot",
+            "size": "L",
+            "price": 32.93
+        },
+        {
+            "sku": "36423651",
+            "color": "Vivid Apricot",
+            "size": "XL",
+            "price": 32.93
+        },
+        {
+            "sku": "36423668",
+            "color": "Vivid Apricot",
+            "size": "XXL",
+            "price": 32.93
+        },
+        {
+            "sku": "37465216",
+            "color": "Intense Lapis",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "37465223",
+            "color": "Intense Lapis",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "37465230",
+            "color": "Intense Lapis",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "37465247",
+            "color": "Intense Lapis",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "37465254",
+            "color": "Intense Lapis",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "37465261",
+            "color": "Intense Lapis",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "37465278",
+            "color": "Intense Lapis",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "37737641",
+            "color": "Festive Holly",
+            "size": "XXS",
+            "price": 26.93
+        },
+        {
+            "sku": "37737658",
+            "color": "Festive Holly",
+            "size": "XS",
+            "price": 26.93
+        },
+        {
+            "sku": "37737665",
+            "color": "Festive Holly",
+            "size": "S",
+            "price": 26.93
+        },
+        {
+            "sku": "37737672",
+            "color": "Festive Holly",
+            "size": "M",
+            "price": 26.93
+        },
+        {
+            "sku": "37737689",
+            "color": "Festive Holly",
+            "size": "L",
+            "price": 26.93
+        },
+        {
+            "sku": "37737696",
+            "color": "Festive Holly",
+            "size": "XL",
+            "price": 26.93
+        },
+        {
+            "sku": "37738501",
+            "color": "Festive Holly",
+            "size": "XXL",
+            "price": 26.93
+        },
+        {
+            "sku": "40506340",
+            "color": "Bougainvillea",
+            "size": "XXS",
+            "price": 41.7
+        },
+        {
+            "sku": "40506357",
+            "color": "Bougainvillea",
+            "size": "XS",
+            "price": 41.7
+        },
+        {
+            "sku": "40506364",
+            "color": "Bougainvillea",
+            "size": "S",
+            "price": 41.7
+        },
+        {
+            "sku": "40506371",
+            "color": "Bougainvillea",
+            "size": "M",
+            "price": 41.7
+        },
+        {
+            "sku": "40506388",
+            "color": "Bougainvillea",
+            "size": "L",
+            "price": 41.7
+        },
+        {
+            "sku": "40506395",
+            "color": "Bougainvillea",
+            "size": "XL",
+            "price": 41.7
+        },
+        {
+            "sku": "40506807",
+            "color": "Bougainvillea",
+            "size": "XXL",
+            "price": 41.7
+        }
+    ]
+}
